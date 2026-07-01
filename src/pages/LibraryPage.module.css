@@ -1,0 +1,24 @@
+.root {
+  position: fixed;
+  inset: 0;
+  overflow-y: auto;
+  padding: 96px 0 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.refreshing {
+  position: fixed;
+  top: 18px;
+  left: 18px;
+  z-index: 19;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: color-mix(in oklab, var(--surface) 80%, transparent);
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}

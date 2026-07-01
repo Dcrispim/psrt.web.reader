@@ -1,0 +1,1 @@
+export { default as SpoilerConst } from './spoiler.tsx';
